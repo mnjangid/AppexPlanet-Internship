@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Nexus Digital Portfolio - Case studies in enterprise web applications, mobile platforms, machine learning, and cloud infrastructure.">
+  <title>Portfolio & Case Studies | Nexus Digital</title>
+  
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Navigation Header -->
+  <header class="header">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">
+        <div class="logo-icon"><i class="fas fa-cube"></i></div>
+        <span>Nexus<span class="gradient-text">Digital</span></span>
+      </a>
+
+      <ul class="nav-menu">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="about.html" class="nav-link">About Us</a></li>
+        <li><a href="services.html" class="nav-link">Services</a></li>
+        <li><a href="portfolio.html" class="nav-link active">Portfolio</a></li>
+        <li><a href="blog.html" class="nav-link">Blog</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" aria-label="Toggle dark/light mode">
+          <i class="fas fa-sun"></i>
+        </button>
+        <a href="contact.html" class="btn btn-primary">Get Started</a>
+        <button class="hamburger" aria-label="Open Mobile Menu">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div class="mobile-nav">
+    <a href="index.html" class="nav-link">Home</a>
+    <a href="about.html" class="nav-link">About Us</a>
+    <a href="services.html" class="nav-link">Services</a>
+    <a href="portfolio.html" class="nav-link active">Portfolio</a>
+    <a href="blog.html" class="nav-link">Blog</a>
+    <a href="contact.html" class="nav-link">Contact</a>
+    <a href="contact.html" class="btn btn-primary" style="margin-top: 1rem;">Get Started</a>
+  </div>
+
+  <main>
+    <section class="section" style="padding-top: 5rem;">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Case Studies</span>
+          <h1 class="section-title">Our Featured <span class="gradient-text">Engineering Works</span></h1>
+          <p class="section-subtitle">Explore selected enterprise products we've architected for global market leaders.</p>
+        </div>
+
+        <!-- Interactive Category Filters -->
+        <div class="filter-bar">
+          <button class="filter-btn active" data-filter="all">All Projects</button>
+          <button class="filter-btn" data-filter="mobile">Mobile & Cloud</button>
+          <button class="filter-btn" data-filter="ai">AI & Machine Learning</button>
+          <button class="filter-btn" data-filter="web">Web Engineering</button>
+          <button class="filter-btn" data-filter="security">Security & DevOps</button>
+        </div>
+
+        <!-- Portfolio Cards Grid -->
+        <div class="grid grid-2" id="portfolioGrid">
+          
+          <!-- Project 1 -->
+          <div class="portfolio-card portfolio-item" data-category="mobile" style="transition: all 0.3s ease;">
+            <img src="assets/project_fintech.png" alt="FinTech Banking App" class="portfolio-img">
+            <div class="portfolio-body">
+              <span class="portfolio-category">Mobile & Cloud</span>
+              <h3 class="portfolio-title">FinTech Mobile Banking Suite</h3>
+              <p style="color:var(--text-secondary); font-size:0.9rem; margin-bottom:1.25rem;">
+                Enterprise iOS & Android banking solution with biometric authentication, instant payments, and multi-currency ledgers.
+              </p>
+              <button class="btn btn-secondary view-project-btn" data-project="1" style="padding:0.5rem 1.25rem; font-size:0.85rem;">
+                View Case Details <i class="fas fa-arrow-right"></i>
+              </button>
+            </div>
+          </div>
+
+          <!-- Project 2 -->
+          <div class="portfolio-card portfolio-item" data-category="ai" style="transition: all 0.3s ease;">
+            <img src="assets/hero_banner.png" alt="AI Diagnostic Portal" class="portfolio-img">
+            <div class="portfolio-body">
+              <span class="portfolio-category" style="color:var(--accent);">AI & Machine Learning</span>
+              <h3 class="portfolio-title">AI Healthcare Diagnostics Portal</h3>
+              <p style="color:var(--text-secondary); font-size:0.9rem; margin-bottom:1.25rem;">
+                Cloud neural imaging portal processing MRI scans in real time with high-accuracy anomaly detection.
+              </p>
+              <button class="btn btn-secondary view-project-btn" data-project="2" style="padding:0.5rem 1.25rem; font-size:0.85rem;">
+                View Case Details <i class="fas fa-arrow-right"></i>
+              </button>
+            </div>
+          </div>
+
+          <!-- Project 3 -->
+          <div class="portfolio-card portfolio-item" data-category="web" style="transition: all 0.3s ease;">
+            <img src="assets/project_fintech.png" alt="E-Commerce Omnichannel" class="portfolio-img">
+            <div class="portfolio-body">
+              <span class="portfolio-category" style="color:var(--primary);">Web Engineering</span>
+              <h3 class="portfolio-title">E-Commerce Omnichannel Platform</h3>
+              <p style="color:var(--text-secondary); font-size:0.9rem; margin-bottom:1.25rem;">
+                Ultra-fast Next.js ecommerce platform handling 20k+ peak requests/min with edge API routing.
+              </p>
+              <button class="btn btn-secondary view-project-btn" data-project="3" style="padding:0.5rem 1.25rem; font-size:0.85rem;">
+                View Case Details <i class="fas fa-arrow-right"></i>
+              </button>
+            </div>
+          </div>
+
+          <!-- Project 4 -->
+          <div class="portfolio-card portfolio-item" data-category="security" style="transition: all 0.3s ease;">
+            <img src="assets/hero_banner.png" alt="Cybersecurity Dashboard" class="portfolio-img">
+            <div class="portfolio-body">
+              <span class="portfolio-category" style="color:var(--accent-pink);">Security & DevOps</span>
+              <h3 class="portfolio-title">Cybersecurity Threat Monitoring UI</h3>
+              <p style="color:var(--text-secondary); font-size:0.9rem; margin-bottom:1.25rem;">
+                Real-time network security dashboard visualising live telemetry, DDoS defense, and active firewall metrics.
+              </p>
+              <button class="btn btn-secondary view-project-btn" data-project="4" style="padding:0.5rem 1.25rem; font-size:0.85rem;">
+                View Case Details <i class="fas fa-arrow-right"></i>
+              </button>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Interactive Project Modal Window -->
+  <div class="modal" id="projectModal">
+    <div class="modal-content">
+      <button class="modal-close" aria-label="Close modal">&times;</button>
+      <span class="section-tag" id="modalCategory">Category</span>
+      <h2 style="font-family:var(--font-heading); font-size:1.75rem; margin: 0.5rem 0 1rem 0;" id="modalTitle">Project Title</h2>
+      
+      <div style="background:var(--bg-surface-elevated); padding:1rem; border-radius:var(--radius-md); margin-bottom:1.25rem; border:1px solid var(--glass-border);">
+        <p style="font-size:0.9rem; color:var(--text-secondary); margin-bottom:0.4rem;"><strong>Client:</strong> <span id="modalClient">Client Name</span></p>
+        <p style="font-size:0.9rem; color:var(--text-secondary);"><strong>Tech Stack:</strong> <span id="modalTech">Technologies used</span></p>
+      </div>
+
+      <p style="color:var(--text-secondary); font-size:0.95rem; line-height:1.6; margin-bottom:1.5rem;" id="modalDesc">
+        Full project overview description will load here.
+      </p>
+
+      <a href="contact.html" class="btn btn-primary" style="width:100%;">Discuss Similar Project</a>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <div class="logo-icon"><i class="fas fa-cube"></i></div>
+            <span>Nexus<span class="gradient-text">Digital</span></span>
+          </a>
+          <p>Architecting enterprise software solutions, scalable cloud systems, and next-gen AI products worldwide.</p>
+        </div>
+
+        <div>
+          <h4 class="footer-title">Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="blog.html">Insights</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-title">Services</h4>
+          <ul class="footer-links">
+            <li><a href="services.html">Web Apps</a></li>
+            <li><a href="services.html">AI & Machine Learning</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-title">Contact HQ</h4>
+          <ul class="footer-links">
+            <li>Silicon Valley Tech Plaza, CA</li>
+            <li>contact@nexusdigital.io</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Nexus Digital Technologies. All rights reserved. Built with precision under Task1.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Nexus Digital Insights - Technical articles, software architecture trends, AI innovations, and cloud engineering best practices.">
+  <title>Insights & Blog | Nexus Digital</title>
+  
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">
+        <div class="logo-icon"><i class="fas fa-cube"></i></div>
+        <span>Nexus<span class="gradient-text">Digital</span></span>
+      </a>
+
+      <ul class="nav-menu">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="about.html" class="nav-link">About Us</a></li>
+        <li><a href="services.html" class="nav-link">Services</a></li>
+        <li><a href="portfolio.html" class="nav-link">Portfolio</a></li>
+        <li><a href="blog.html" class="nav-link active">Blog</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" aria-label="Toggle dark/light mode">
+          <i class="fas fa-sun"></i>
+        </button>
+        <a href="contact.html" class="btn btn-primary">Get Started</a>
+        <button class="hamburger" aria-label="Open Mobile Menu">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div class="mobile-nav">
+    <a href="index.html" class="nav-link">Home</a>
+    <a href="about.html" class="nav-link">About Us</a>
+    <a href="services.html" class="nav-link">Services</a>
+    <a href="portfolio.html" class="nav-link">Portfolio</a>
+    <a href="blog.html" class="nav-link active">Blog</a>
+    <a href="contact.html" class="nav-link">Contact</a>
+    <a href="contact.html" class="btn btn-primary" style="margin-top: 1rem;">Get Started</a>
+  </div>
+
+  <main>
+    <section class="section" style="padding-top: 5rem;">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Technical Writings</span>
+          <h1 class="section-title">Insights & <span class="gradient-text">Engineering Blog</span></h1>
+          <p class="section-subtitle">Deep dives into software architecture, AI model deployment, and cloud infrastructure.</p>
+        </div>
+
+        <!-- Real-Time Article Search Input -->
+        <div class="search-box">
+          <i class="fas fa-search search-icon"></i>
+          <input type="text" id="blogSearch" class="search-input" placeholder="Search articles by title, topic, or technology...">
+        </div>
+
+        <!-- Article Cards Grid -->
+        <div class="grid grid-3" id="blogGrid">
+          
+          <!-- Article 1 -->
+          <div class="glass-card blog-card">
+            <div class="blog-meta">
+              <span><i class="far fa-calendar-alt"></i> Aug 02, 2026</span>
+              <span><i class="far fa-clock"></i> 6 min read</span>
+            </div>
+            <h3 class="blog-title" style="font-family:var(--font-heading); font-size:1.25rem; margin-bottom:0.75rem;">
+              Scaling Next.js Micro-Frontends for Enterprise Applications
+            </h3>
+            <p class="blog-excerpt" style="color:var(--text-secondary); font-size:0.9rem; margin-bottom:1.25rem;">
+              How to architect modular React applications with edge routing, isolated build pipelines, and zero-downtime deployment strategies.
+            </p>
+            <div style="display:flex; justify-content:space-between; align-items:center;">
+              <span style="font-size:0.8rem; color:var(--primary); font-weight:600;">#Frontend</span>
+              <a href="#" class="btn btn-outline" style="padding:0.35rem 0.9rem; font-size:0.8rem;">Read Article</a>
+            </div>
+          </div>
+
+          <!-- Article 2 -->
+          <div class="glass-card blog-card">
+            <div class="blog-meta">
+              <span><i class="far fa-calendar-alt"></i> Jul 24, 2026</span>
+              <span><i class="far fa-clock"></i> 9 min read</span>
+            </div>
+            <h3 class="blog-title" style="font-family:var(--font-heading); font-size:1.25rem; margin-bottom:0.75rem;">
+              Optimizing Large Language Model (LLM) Latency at Scale
+            </h3>
+            <p class="blog-excerpt" style="color:var(--text-secondary); font-size:0.9rem; margin-bottom:1.25rem;">
+              Techniques for quantized model serving, GPU memory caching, and streaming token responses for sub-100ms API endpoints.
+            </p>
+            <div style="display:flex; justify-content:space-between; align-items:center;">
+              <span style="font-size:0.8rem; color:var(--secondary); font-weight:600;">#AI & ML</span>
+              <a href="#" class="btn btn-outline" style="padding:0.35rem 0.9rem; font-size:0.8rem;">Read Article</a>
+            </div>
+          </div>
+
+          <!-- Article 3 -->
+          <div class="glass-card blog-card">
+            <div class="blog-meta">
+              <span><i class="far fa-calendar-alt"></i> Jul 11, 2026</span>
+              <span><i class="far fa-clock"></i> 5 min read</span>
+            </div>
+            <h3 class="blog-title" style="font-family:var(--font-heading); font-size:1.25rem; margin-bottom:0.75rem;">
+              Building Zero-Trust Cloud Architectures with Terraform
+            </h3>
+            <p class="blog-excerpt" style="color:var(--text-secondary); font-size:0.9rem; margin-bottom:1.25rem;">
+              Enforcing least-privilege IAM policies, automated security scanning, and multi-region failovers using infrastructure code.
+            </p>
+            <div style="display:flex; justify-content:space-between; align-items:center;">
+              <span style="font-size:0.8rem; color:var(--accent); font-weight:600;">#DevOps</span>
+              <a href="#" class="btn btn-outline" style="padding:0.35rem 0.9rem; font-size:0.8rem;">Read Article</a>
+            </div>
+          </div>
+
+          <!-- Article 4 -->
+          <div class="glass-card blog-card">
+            <div class="blog-meta">
+              <span><i class="far fa-calendar-alt"></i> Jun 29, 2026</span>
+              <span><i class="far fa-clock"></i> 7 min read</span>
+            </div>
+            <h3 class="blog-title" style="font-family:var(--font-heading); font-size:1.25rem; margin-bottom:0.75rem;">
+              The Evolution of Responsive CSS Glassmorphism
+            </h3>
+            <p class="blog-excerpt" style="color:var(--text-secondary); font-size:0.9rem; margin-bottom:1.25rem;">
+              Modern CSS backdrop-filter techniques, CSS custom variables, and accessible dark/light contrast ratios.
+            </p>
+            <div style="display:flex; justify-content:space-between; align-items:center;">
+              <span style="font-size:0.8rem; color:var(--accent-pink); font-weight:600;">#UI & UX</span>
+              <a href="#" class="btn btn-outline" style="padding:0.35rem 0.9rem; font-size:0.8rem;">Read Article</a>
+            </div>
+          </div>
+
+          <!-- Article 5 -->
+          <div class="glass-card blog-card">
+            <div class="blog-meta">
+              <span><i class="far fa-calendar-alt"></i> Jun 15, 2026</span>
+              <span><i class="far fa-clock"></i> 8 min read</span>
+            </div>
+            <h3 class="blog-title" style="font-family:var(--font-heading); font-size:1.25rem; margin-bottom:0.75rem;">
+              Securing WebSockets against Real-Time DDoS Attacks
+            </h3>
+            <p class="blog-excerpt" style="color:var(--text-secondary); font-size:0.9rem; margin-bottom:1.25rem;">
+              Rate limiting patterns, connection token validation, and distributed Redis cluster state management for live apps.
+            </p>
+            <div style="display:flex; justify-content:space-between; align-items:center;">
+              <span style="font-size:0.8rem; color:var(--primary); font-weight:600;">#Cybersecurity</span>
+              <a href="#" class="btn btn-outline" style="padding:0.35rem 0.9rem; font-size:0.8rem;">Read Article</a>
+            </div>
+          </div>
+
+          <!-- Article 6 -->
+          <div class="glass-card blog-card">
+            <div class="blog-meta">
+              <span><i class="far fa-calendar-alt"></i> May 28, 2026</span>
+              <span><i class="far fa-clock"></i> 4 min read</span>
+            </div>
+            <h3 class="blog-title" style="font-family:var(--font-heading); font-size:1.25rem; margin-bottom:0.75rem;">
+              Mobile Performance Optimization with React Native Hermes
+            </h3>
+            <p class="blog-excerpt" style="color:var(--text-secondary); font-size:0.9rem; margin-bottom:1.25rem;">
+              Reducing TTI (Time to Interactive), memory footprint, and APK binary bundle sizes for global app distribution.
+            </p>
+            <div style="display:flex; justify-content:space-between; align-items:center;">
+              <span style="font-size:0.8rem; color:var(--secondary); font-weight:600;">#Mobile</span>
+              <a href="#" class="btn btn-outline" style="padding:0.35rem 0.9rem; font-size:0.8rem;">Read Article</a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter Banner -->
+    <section class="section" style="background: var(--bg-surface);">
+      <div class="container">
+        <div class="glass-card" style="max-width: 800px; margin: 0 auto; text-align: center;">
+          <h2 class="section-title" style="font-size: 1.85rem;">Subscribe to Tech Dispatch</h2>
+          <p class="section-subtitle" style="margin-bottom: 1.5rem;">Get bi-weekly technical engineering articles delivered directly to your inbox. No spam, ever.</p>
+          
+          <form style="display:flex; gap:0.75rem; max-width:500px; margin:0 auto; flex-wrap:wrap;" onsubmit="event.preventDefault(); alert('Subscribed successfully! Welcome to Tech Dispatch.');">
+            <input type="email" placeholder="Enter your work email address" required class="form-control" style="flex:1;">
+            <button type="submit" class="btn btn-primary">Subscribe <i class="fas fa-paper-plane"></i></button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <div class="logo-icon"><i class="fas fa-cube"></i></div>
+            <span>Nexus<span class="gradient-text">Digital</span></span>
+          </a>
+          <p>Architecting enterprise software solutions, scalable cloud systems, and next-gen AI products worldwide.</p>
+        </div>
+
+        <div>
+          <h4 class="footer-title">Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="blog.html">Insights</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-title">Services</h4>
+          <ul class="footer-links">
+            <li><a href="services.html">Web Apps</a></li>
+            <li><a href="services.html">AI & Machine Learning</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-title">Contact HQ</h4>
+          <ul class="footer-links">
+            <li>Silicon Valley Tech Plaza, CA</li>
+            <li>contact@nexusdigital.io</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Nexus Digital Technologies. All rights reserved. Built with precision under Task1.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

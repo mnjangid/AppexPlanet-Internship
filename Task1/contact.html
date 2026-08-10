@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Nexus Digital - Get in touch with our engineering solution architects. Request consultations, proposals, and support.">
+  <title>Contact Us & FAQ | Nexus Digital</title>
+  
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Navigation Header -->
+  <header class="header">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">
+        <div class="logo-icon"><i class="fas fa-cube"></i></div>
+        <span>Nexus<span class="gradient-text">Digital</span></span>
+      </a>
+
+      <ul class="nav-menu">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="about.html" class="nav-link">About Us</a></li>
+        <li><a href="services.html" class="nav-link">Services</a></li>
+        <li><a href="portfolio.html" class="nav-link">Portfolio</a></li>
+        <li><a href="blog.html" class="nav-link">Blog</a></li>
+        <li><a href="contact.html" class="nav-link active">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" aria-label="Toggle dark/light mode">
+          <i class="fas fa-sun"></i>
+        </button>
+        <a href="contact.html" class="btn btn-primary">Get Started</a>
+        <button class="hamburger" aria-label="Open Mobile Menu">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div class="mobile-nav">
+    <a href="index.html" class="nav-link">Home</a>
+    <a href="about.html" class="nav-link">About Us</a>
+    <a href="services.html" class="nav-link">Services</a>
+    <a href="portfolio.html" class="nav-link">Portfolio</a>
+    <a href="blog.html" class="nav-link">Blog</a>
+    <a href="contact.html" class="nav-link active">Contact</a>
+    <a href="contact.html" class="btn btn-primary" style="margin-top: 1rem;">Get Started</a>
+  </div>
+
+  <main>
+    <!-- Contact Form & Info Grid -->
+    <section class="section" style="padding-top: 5rem;">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Let's Connect</span>
+          <h1 class="section-title">Start Your Digital <span class="gradient-text">Transformation</span></h1>
+          <p class="section-subtitle">Have a project in mind or need technical guidance? Speak directly with our lead architects.</p>
+        </div>
+
+        <div class="grid grid-2" style="align-items: flex-start;">
+          
+          <!-- Contact Details Cards -->
+          <div style="display:flex; flex-direction:column; gap:1.5rem;">
+            <div class="glass-card" style="display:flex; gap:1.25rem; align-items:center;">
+              <div class="service-icon" style="margin-bottom:0;"><i class="fas fa-location-dot"></i></div>
+              <div>
+                <h3 style="font-size:1.1rem;">Headquarters</h3>
+                <p style="color:var(--text-secondary); font-size:0.9rem;">100 Silicon Valley Blvd, Suite 400, San Jose, CA 95134</p>
+              </div>
+            </div>
+
+            <div class="glass-card" style="display:flex; gap:1.25rem; align-items:center;">
+              <div class="service-icon" style="margin-bottom:0; background:rgba(6,182,212,0.15); color:var(--secondary);"><i class="fas fa-envelope"></i></div>
+              <div>
+                <h3 style="font-size:1.1rem;">Email Us</h3>
+                <p style="color:var(--text-secondary); font-size:0.9rem;">contact@nexusdigital.io | support@nexusdigital.io</p>
+              </div>
+            </div>
+
+            <div class="glass-card" style="display:flex; gap:1.25rem; align-items:center;">
+              <div class="service-icon" style="margin-bottom:0; background:rgba(16,185,129,0.15); color:var(--accent);"><i class="fas fa-phone"></i></div>
+              <div>
+                <h3 style="font-size:1.1rem;">Call Direct</h3>
+                <p style="color:var(--text-secondary); font-size:0.9rem;">+1 (800) 555-0199 (Mon - Fri, 8:00 AM - 6:00 PM PST)</p>
+              </div>
+            </div>
+
+            <!-- Styled Map Section Mockup -->
+            <div class="glass-card" style="padding:1.5rem; text-align:center;">
+              <div style="height: 180px; background: var(--bg-surface-elevated); border-radius: var(--radius-md); border:1px solid var(--glass-border); display:flex; flex-direction:column; align-items:center; justify-content:center; gap:0.5rem; color:var(--text-secondary);">
+                <i class="fas fa-map-location-dot" style="font-size:2.5rem; color:var(--primary);"></i>
+                <strong style="color:var(--text-primary);">Interactive Global HQ Location</strong>
+                <span style="font-size:0.85rem;">Latitude: 37.3382° N, Longitude: 121.8863° W</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Interactive Contact Form -->
+          <div class="glass-card">
+            <h2 style="font-family:var(--font-heading); font-size:1.5rem; margin-bottom:1.5rem;">Send Us a Message</h2>
+            
+            <div class="alert alert-success" id="formSuccessAlert"></div>
+
+            <form id="contactForm" novalidate>
+              <div class="form-group">
+                <label for="name" class="form-label">Full Name *</label>
+                <input type="text" id="name" class="form-control" placeholder="e.g. John Doe">
+                <div class="form-error">Please enter your full name.</div>
+              </div>
+
+              <div class="form-group">
+                <label for="email" class="form-label">Email Address *</label>
+                <input type="email" id="email" class="form-control" placeholder="e.g. john@company.com">
+                <div class="form-error">Please enter a valid email address.</div>
+              </div>
+
+              <div class="form-group">
+                <label for="subject" class="form-label">Project Subject / Service Interest *</label>
+                <input type="text" id="subject" class="form-control" placeholder="e.g. Web App Engineering & AI Integration">
+                <div class="form-error">Please provide a subject.</div>
+              </div>
+
+              <div class="form-group">
+                <label for="message" class="form-label">Project Details & Requirements *</label>
+                <textarea id="message" class="form-control" placeholder="Tell us about your project scope, timeline, and key requirements..."></textarea>
+                <div class="form-error">Message must be at least 10 characters long.</div>
+              </div>
+
+              <button type="submit" class="btn btn-primary" style="width:100%; font-size:1.05rem;">
+                Submit Project Request <i class="fas fa-paper-plane"></i>
+              </button>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Accordion Section -->
+    <section class="section" style="background: var(--bg-surface);">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Got Questions?</span>
+          <h2 class="section-title">Frequently Asked Questions</h2>
+          <p class="section-subtitle">Common questions regarding our engineering engagement model and delivery timelines.</p>
+        </div>
+
+        <div class="faq-list">
+          
+          <div class="faq-item">
+            <div class="faq-header">
+              <span>How quickly can a dedicated engineering team onboard?</span>
+              <i class="fas fa-chevron-down faq-icon"></i>
+            </div>
+            <div class="faq-content">
+              <p>Typically, we can assemble and onboard a dedicated full-stack engineering team within 5 to 10 business days following technical discovery and agreement alignment.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-header">
+              <span>Do you provide ongoing maintenance and SLA guarantees?</span>
+              <i class="fas fa-chevron-down faq-icon"></i>
+            </div>
+            <div class="faq-content">
+              <p>Yes. All enterprise deployments include 24/7 automated cloud infrastructure monitoring, zero-downtime updates, security patching, and up to 99.99% SLA uptime guarantees.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-header">
+              <span>Who retains full Intellectual Property (IP) rights?</span>
+              <i class="fas fa-chevron-down faq-icon"></i>
+            </div>
+            <div class="faq-content">
+              <p>You retain 100% of all code, intellectual property, architecture designs, and data. All deliverables are handed over to your organization upon project completion.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-header">
+              <span>What security certifications do your software engineers hold?</span>
+              <i class="fas fa-chevron-down faq-icon"></i>
+            </div>
+            <div class="faq-content">
+              <p>Our senior engineers hold AWS Certified Solutions Architect, Certified Kubernetes Administrator (CKA), CISSP, and SOC2 compliance certifications.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <div class="logo-icon"><i class="fas fa-cube"></i></div>
+            <span>Nexus<span class="gradient-text">Digital</span></span>
+          </a>
+          <p>Architecting enterprise software solutions, scalable cloud systems, and next-gen AI products worldwide.</p>
+        </div>
+
+        <div>
+          <h4 class="footer-title">Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="blog.html">Insights</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-title">Services</h4>
+          <ul class="footer-links">
+            <li><a href="services.html">Web Apps</a></li>
+            <li><a href="services.html">AI & Machine Learning</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-title">Contact HQ</h4>
+          <ul class="footer-links">
+            <li>Silicon Valley Tech Plaza, CA</li>
+            <li>contact@nexusdigital.io</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Nexus Digital Technologies. All rights reserved. Built with precision under Task1.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
